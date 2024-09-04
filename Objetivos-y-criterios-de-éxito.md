@@ -1,4 +1,5 @@
 # Objetivos:
+* Desarrollar una plataforma web con acceso multiplataforma
 * Brindar información seleccionada y
 analizada sobre temas específicos en materia de tecnología, patentes, proyectos, ciencia, mercado,
 tendencias u otras áreas de relevancia e interés para los lineamientos ministeriales y de FIA,
