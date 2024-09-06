@@ -8,3 +8,7 @@
 # Criterios de éxito:
 * Generación de boletines.
 * Verificación más eficiente de los boletines.
+* El interfaz de la plataforma debe ser accesible por los usuarios.
+* Plataforma con información actualizada sobre tendencias, tecnología, patentes, y proyectos.
+* El sitio debe proporcionar información útil que influya en la planificación o ejecución de proyectos ministeriales.
+* Entrega del proyecto en el tiempo acordado y dentro del presupuesto previsto es un criterio clave de éxito en términos de gestión de recursos. 
