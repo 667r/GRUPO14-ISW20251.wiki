@@ -12,3 +12,5 @@ Vigilancia (Boletines, Estudios y Panoramas)
 Sag, Indap), Corfo, Min. Ciencias, Universidades, Empresas Consultoras.
 
 # Diagrama de contexto
+
+![03-_Modelo_de_contexto___dominio](uploads/c98a819ff2fccf6753f729d83425c91e/03-_Modelo_de_contexto___dominio.jpeg)
