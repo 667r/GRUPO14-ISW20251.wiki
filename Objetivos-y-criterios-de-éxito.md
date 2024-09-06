@@ -6,3 +6,5 @@ tendencias u otras áreas de relevancia e interés para los lineamientos ministe
 prioridades territoriales y productivas, entre otras
 
 # Criterios de éxito:
+* Generación de boletines
+* Verificación más eficiente de los boletines
