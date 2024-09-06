@@ -1,0 +1,1 @@
+![domainmodel](uploads/973e69193af5172b22bfc4dbb71fabb0/domainmodel.png)
