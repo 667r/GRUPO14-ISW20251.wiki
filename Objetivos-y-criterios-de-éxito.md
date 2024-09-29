@@ -5,7 +5,7 @@ Desarrollar una plataforma web con acceso multiplataforma que centralice la info
 # Objetivos Específicos
 
 * Generar y verificar los boletines.
-**Criterio de aceptación**: Generación y revisión eficiente de boletines para asegurar que la información distribuida sea precisa y de calidad.
+**Criterio de éxito**: Generación y revisión eficiente de boletines para asegurar que la información distribuida sea precisa y de calidad.
 
 * Centralizar y organizar la información clave en una plataforma accesible y fácil de navegar para los usuarios.
 **Criterio de éxito**: Los usuarios deben poder acceder rápidamente a contenidos de relevancia.
