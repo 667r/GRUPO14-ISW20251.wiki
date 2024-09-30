@@ -39,4 +39,6 @@
 -  Ofrecer una interfaz donde los usuarios puedan consultar boletines anteriores y configuraciones de suscripción.
 -  Relaciones: Se relaciona con todas las entidades internas y externas, ofreciendo contenido actualizado y accesible.
 
+*Modelo gráfico*
+
 ![domainmodel2](uploads/bd54a69b381261c930123945a7275064/domainmodel2.png)
