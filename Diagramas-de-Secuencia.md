@@ -1,3 +1,4 @@
-- Diagrama de Secuencia 1
-- Diagrama de Secuencia 2
-- Diagrama de Secuencia 3
+- Diagrama de Secuencia -> HU1: Generación de Boletines
+- Diagrama de Secuencia -> HU2: Acceso a información específica
+- Diagrama de Secuencia -> HU3: Actualización de Contenidos
+- Diagrama de Secuencia -> HU4: Gestión de accesos y permisos
