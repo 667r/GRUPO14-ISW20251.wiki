@@ -3,3 +3,4 @@
 - Diagrama de Secuencia -> HU2: Acceso a información específica
 - Diagrama de Secuencia -> HU3: Actualización de Contenidos
 - Diagrama de Secuencia -> HU4: Gestión de accesos y permisos
+- ![Captura_de_pantalla_2024-09-30_a_la_s__11.01.59_p._m.](uploads/9ebdd1341ff10c4fa6f65bcc1cee95ae/Captura_de_pantalla_2024-09-30_a_la_s__11.01.59_p._m..png)
