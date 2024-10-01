@@ -1,7 +1,7 @@
 - _Diagrama de Secuencia -> HU1: Generación de Boletines_
 - ![Diagrama_de_secuencia_1](uploads/e078165330de00ef6b36d08b69dd8f7d/Diagrama_de_secuencia_1.png)
 - Diagrama de Secuencia -> HU2: Acceso a información específica
-- ![Diagrama_de_secuencia_2](uploads/040c03152e4d4acc0822430a938a3cf1/Diagrama_de_secuencia_2.png)
+- ![Diagrama_de_secuencia_2](uploads/378e3bf3790e4478447ade82cc9808d2/Diagrama_de_secuencia_2.png)
 - Diagrama de Secuencia -> HU3: Actualización de Contenidos
 - Diagrama de Secuencia -> HU4: Gestión de accesos y permisos
 - ![Captura_de_pantalla_2024-09-30_a_la_s__11.01.59_p._m.](uploads/9ebdd1341ff10c4fa6f65bcc1cee95ae/Captura_de_pantalla_2024-09-30_a_la_s__11.01.59_p._m..png)
