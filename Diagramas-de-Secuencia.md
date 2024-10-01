@@ -1,5 +1,5 @@
 - _Diagrama de Secuencia -> HU1: Generación de Boletines_
-- ![Diagrama_de_secuencia_1](uploads/e078165330de00ef6b36d08b69dd8f7d/Diagrama_de_secuencia_1.png)
+- ![Diagrama_de_secuencia_1](uploads/6060d498e0524b60cb603cf2fa8d91a4/Diagrama_de_secuencia_1.png)
 - Diagrama de Secuencia -> HU2: Acceso a información específica
 - ![Diagrama_de_secuencia_2](uploads/378e3bf3790e4478447ade82cc9808d2/Diagrama_de_secuencia_2.png)
 - Diagrama de Secuencia -> HU3: Actualización de Contenidos
