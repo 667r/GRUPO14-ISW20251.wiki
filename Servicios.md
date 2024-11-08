@@ -1,4 +1,5 @@
 **Contexto**
+
 En el contexto de la historia de usuario 5, se desea notificar a los usuarios sobre las nuevas publicaciones de sus temas de interés, para lograr ésto se utilizará la [API de Mailgun](https://www.mailgun.com/es/productos/envios/api-email/api-email-gratuita/) para enviar correos electrónicos automatizados a los usuarios suscritos a temas específicos, notificándolos de nuevas publicaciones sin que deban ingresar a la plataforma para comprobar actualizaciones.
 
 **Flujo de notificaciones**
