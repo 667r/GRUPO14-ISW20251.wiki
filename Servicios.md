@@ -23,12 +23,17 @@ En el contexto de la historia de usuario 5, se desea notificar a los usuarios so
     - Cuerpo: objeto JSON que contiene los parámetros anteriores
 
         {
+
           "contenido_id": "123",
 
           "usuario_id": "11"
         }
 
-    - 
+    - El servidor, al recibir la solicitud, procesa los datos:
+        - Verifica que el contenido_id y usuario_id existan en la base de datos
+        - Genera el mensaje del correo con los detalles del contenido
+        - Envía los datos del correo a la API para que procese el envío
+    
     - Retorno: la API responde con un mensaje indicando si la operación fue exitosa 
 
         {
@@ -40,7 +45,7 @@ En el contexto de la historia de usuario 5, se desea notificar a los usuarios so
         } 
 
 2. Ruta: /notificaciones/error-reintento
-    - Descripción: Endpoint para manejar los errores y reintentar envíos fallidos.
+    - Descripción: el sistema backend hace la solicitud al endpoint para manejar los errores y reintentar envíos fallidos.
     - Método HTTP: POST (indica que se está enviando información al servidor para procesarla)
     - Parámetros:
 
@@ -53,14 +58,39 @@ En el contexto de la historia de usuario 5, se desea notificar a los usuarios so
           "correo_id": "c11"
 
         }
+    - El servidor realiza:
+        - Comprueba que correo_id sea válido y verifica cuantos intentos se han realizado
+        - Vuelve a enviar el correo utilizando la API
+        - Si es exitoso, marca el correo como enviado en la base de datos y actualiza los registros de notificaciones
+        - si falla, aumenta el contador de intentos y programa otro intento
 
-    - Retorno: el sistema responde indicando que el renintento está en proceso
+    - Retorno: el sistema responde indicando el estado del renintento 
+        - Si el correo se envía correctamente:
  
-        {
+            {
 
-          "status": "reintento_en_proceso",
+              "status": "success",
 
-          "message": "Se intentará enviar el correo nuevamente" 
+              "message": "Correo reenviado correctamente" 
 
-        } 
+            } 
 
+        - Si el correo falla nuevamente, pero se permite otro intento:
+ 
+            {
+
+              "status": "reintento_programado",
+
+              "message": "El correo no pudo ser enviado, se intentará nuevamente en 10 minutos" 
+
+            } 
+
+        - Si el correo no se envía correctamente y se ha llegado al límite de intentos:
+ 
+            {
+
+              "status": "error",
+
+              "message": "No se pudo enviar el correo tras múltiples intentos" 
+
+            } 
