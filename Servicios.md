@@ -58,7 +58,7 @@ En el contexto de la historia de usuario 5, se desea notificar a los usuarios so
           "correo_id": "c11"
 
         }
-    - El servidor realiza:
+    - El servidor realiza lo siguiente:
         - Comprueba que correo_id sea válido y verifica cuantos intentos se han realizado
         - Vuelve a enviar el correo utilizando la API
         - Si es exitoso, marca el correo como enviado en la base de datos y actualiza los registros de notificaciones
