@@ -17,9 +17,9 @@ En el contexto de la historia de usuario 5, se desea notificar a los usuarios so
     - Método HTTP: POST (indica que se están enviando datos al servidor)
     - Parámetros:
 
-        contenido_id(string, requerido): ID de la nueva publicación
+        - contenido_id(string, requerido): ID de la nueva publicación
 
-        usuario_id(string, requerido): ID de la persona interesada en la nueva publicación
+        - usuario_id(string, requerido): ID de la persona interesada en la nueva publicación
     - Cuerpo: objeto JSON que contiene los parámetros anteriores
 
         {
@@ -45,7 +45,8 @@ En el contexto de la historia de usuario 5, se desea notificar a los usuarios so
     - Método HTTP: POST (indica que se está enviando información al servidor para procesarla)
     - Parámetros:
 
-        correo_id(string, requerido): ID del correo fallido
+        - correo_id(string, requerido): ID del correo fallido
+
     - Cuerpo: objeto JSON que contiene el parámetro anterior
 
         {
