@@ -16,31 +16,51 @@ En el contexto de la historia de usuario 5, se desea notificar a los usuarios so
     - Descripción: Endpoint que permite al frontend enviar información sobre las nuevas publicaciones al backend.
     - Método HTTP: POST (indica que se están enviando datos al servidor)
     - Parámetros:
+
         contenido_id(string, requerido): ID de la nueva publicación
+
         usuario_id(string, requerido): ID de la persona interesada en la nueva publicación
     - Cuerpo: objeto JSON que contiene los parámetros anteriores
+
         {
+
           "contenido_id": "123",
+
           "usuario_id": "11"
+
         }
+
     - Retorno: la API responde con un mensaje indicando si la operación fue exitosa 
+
         {
+
           "status": "success",
+
           "message": "Notificación enviada correctamente" 
+
         } 
 
-2. Ruta:
+2. Ruta: /notificaciones/error-reintento
     - Descripción: Endpoint para manejar los errores y reintentar envíos fallidos.
     - Método HTTP: POST (indica que se está enviando información al servidor para procesarla)
     - Parámetros:
+
         correo_id(string, requerido): ID del correo fallido
     - Cuerpo: objeto JSON que contiene el parámetro anterior
+
         {
+
           "correo_id": "c11"
+
         }
+
     - Retorno: el sistema responde indicando que el renintento está en proceso
+ 
         {
+
           "status": "reintento_en_proceso",
+
           "message": "Se intentará enviar el correo nuevamente" 
+
         } 
 
