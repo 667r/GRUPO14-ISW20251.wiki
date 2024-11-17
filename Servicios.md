@@ -8,7 +8,7 @@ En el contexto de la historia de usuario 5, se desea notificar a los usuarios so
 3. Para cada usuario interesado, el sistema crea una solicitud de correo usando la API, personalizando el mensaje con la información del boletín creado.
 4. Mailgun procesa la solicitud y envía el correo a los usuarios.
 
-- **Errores en la API:** Si Mailgun devuelve un error, el sistema debe reintentar enviar el correo después de un tiempo determinado.
+- **Errores en la API:** Si Mailgun devuelve un error, el sistema debe reintentar enviar el correo después de un tiempo determinado, con un límite de 3 intentos.
 
 **Documentación**
 
