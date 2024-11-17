@@ -13,7 +13,7 @@ En el contexto de la historia de usuario 5, se desea notificar a los usuarios so
 **Documentación**
 
 1. Ruta: /notificaciones/publicacion
-    - Descripción: Endpoint que permite al frontend enviar información sobre las nuevas publicaciones al backend.
+    - Descripción: Endpoint que permite al frontend (el cliente) enviar información sobre las nuevas publicaciones al backend (servidor).
     - Método HTTP: POST (indica que se están enviando datos al servidor)
     - Parámetros:
 
@@ -23,13 +23,12 @@ En el contexto de la historia de usuario 5, se desea notificar a los usuarios so
     - Cuerpo: objeto JSON que contiene los parámetros anteriores
 
         {
-
           "contenido_id": "123",
 
           "usuario_id": "11"
-
         }
 
+    - 
     - Retorno: la API responde con un mensaje indicando si la operación fue exitosa 
 
         {
