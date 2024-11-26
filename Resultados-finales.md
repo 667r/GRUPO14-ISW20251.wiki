@@ -10,8 +10,8 @@
 | Visualización de documentos  |         HU 002           |                   |
 | Filtros básicos              |         HU 002           |                   |
 | Interfaz intuitiva           |         HU 002           |                   |
-| Clasificación por interés    |         HU 003           |                   |
-| Búsqueda avanzada            |         HU 003           |                   |
+| Notificación de actualizacion de informes|     HU 003   | no implementado   |
+| Validación de contenidos     |         HU 003           | no implementado   |
 | Roles de usuario             |         HU 004           |                   |
 | Asignación de accesos        |         HU 004           |                   |
 | Control de seguridad         |         HU 004           |                   |
