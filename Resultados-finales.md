@@ -12,9 +12,9 @@
 | Interfaz intuitiva          |         HU 002           |                   |
 | Clasificación por interés   |         HU 003           |                   |
 | Búsqueda avanzada           |         HU 003           |                   |
-|        |         HU 003           |                   |
-| Creación de boletines       |         HU 001           |                   |
-| Creación de boletines       |         HU 001           |                   |
+| Roles de usuario            |         HU 004           |                   |
+| Creación de boletines       |         HU 004           |                   |
+| Creación de boletines       |         HU 004           |                   |
 | Creación de boletines       |         HU 001           |                   |
 
 **Objetivos logrados**
