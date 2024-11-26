@@ -1,4 +1,4 @@
-**Aspectos logrados**
+**Aspectos trabajados**
 
 
 | Funcionalidades              |    Historia de usuario   | Código relacionado|
