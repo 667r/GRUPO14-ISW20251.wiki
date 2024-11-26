@@ -31,4 +31,4 @@ Además, se entregó el proyecto dentro del tiempo y presupuesto previstos, lo q
 
 Sin embargo, no se logró cumplir completamente con dos objetivos específicos: la revisión de boletines y la actualización constante de contenidos sobre temas tecnológicos, avances científicos y patentes. Aunque estos aspectos representan áreas de mejora, el progreso alcanzado en los otros objetivos demuestra el compromiso y la eficiencia del equipo en entregar una solución adaptable a las necesidades de los usuarios. 
 
-En resumen, el proyecto alcanzó con éxito su propósito principal, dejando un sólido punto de partida para futuras iteraciones y mejoras.
+En resumen, el proyecto alcanzó con éxito su propósito principal, pero no el final, dejando un sólido punto de partida para futuras iteraciones y mejoras. La no total finalización del proyecto pudo deberse a varios factores que nos afectaron como la falta de tiempo o mala organización que tuvimos como grupo.
