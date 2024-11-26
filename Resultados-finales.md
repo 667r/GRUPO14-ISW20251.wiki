@@ -1,20 +1,20 @@
 **Aspectos logrados**
 
 
-| Funcionalidades           |    Historia de usuario   | Código relacionado|
-| ------------------------- | ------------------------ |-------------------|
-| Creación de boletines     |         HU 001           |                   |
-| Publicación automática    |         HU 001           |                   |
-| Gestió de fuentes         |         HU 001           |                   |
-| Navegación por categorías |         HU 002           |                   |
-| Creación de boletines     |         HU 001           |                   |
-| Creación de boletines     |         HU 001           |                   |
-| Creación de boletines     |         HU 001           |                   |
-| Creación de boletines     |         HU 001           |                   |
-| Creación de boletines     |         HU 001           |                   |
-| Creación de boletines     |         HU 001           |                   |
-| Creación de boletines     |         HU 001           |                   |
-| Creación de boletines     |         HU 001           |                   |
-| Creación de boletines     |         HU 001           |                   |
+| Funcionalidades             |    Historia de usuario   | Código relacionado|
+| --------------------------- | ------------------------ |-------------------|
+| Creación de boletines       |         HU 001           |                   |
+| Publicación automática      |         HU 001           |                   |
+| Gestió de fuentes           |         HU 001           |                   |
+| Navegación por categorías   |         HU 002           |                   |
+| Visualización de documentos |         HU 002           |                   |
+| Filtros básicos             |         HU 002           |                   |
+| Interfaz intuitiva          |         HU 002           |                   |
+| Clasificación por interés   |         HU 003           |                   |
+| Búsqueda avanzada           |         HU 003           |                   |
+|        |         HU 003           |                   |
+| Creación de boletines       |         HU 001           |                   |
+| Creación de boletines       |         HU 001           |                   |
+| Creación de boletines       |         HU 001           |                   |
 
 **Objetivos logrados**
