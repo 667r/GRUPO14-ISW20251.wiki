@@ -25,7 +25,7 @@
 
 **Conclusión de los objetivos cumplidos**
 
-Logramos satisfacer la mayoría de los objetivos establecidos en un inicio, demostrando un avance constante para cumplir con el proposito final. La plataforma es funcional, accesible y cumple con las expectativas en términos de centralización y organización de la información clave. Los usuarios pueden navegar fácilmente y acceder rápidamente a los contenidos relevantes, facilitando así la toma de decisiones estratégicas mediante la inclusión de un buscador con filtros temáticos y geográficos.
+Logramos satisfacer la mayoría de los objetivos establecidos en un inicio, demostrando un avance constante para cumplir con el proposito final. La plataforma es parcialmente funcional, pero es accesible y cumple con las expectativas en términos de centralización y organización de la información clave. Los usuarios pueden navegar fácilmente y acceder rápidamente a los contenidos relevantes, facilitando así la toma de decisiones estratégicas mediante la inclusión de un buscador con filtros temáticos y geográficos.
 
 Además, se entregó el proyecto dentro del tiempo y presupuesto previstos, lo que asegura un cumplimiento riguroso de las metas establecidas en el cronograma.
 
