@@ -1,15 +1,20 @@
 **Aspectos logrados**
 
 
-| Historia de usuario |      Funcionalidades     | Código relacionado|
-| ------------------- | ------------------------ |-------------------|
-|        HU 001       | - Creación de boletines  
-                        - Verificacion de contenidos | | 
-|                     |                          |                   |
-|        HU 002       |                          |                   |
-|        HU 003       |                          |                   |
-|        HU 004       |                          |                   |
-|        HU 005       |                          |                   |
-|        HU 006       |                          |                   |
+| Funcionalidades           |    Historia de usuario   | Código relacionado|
+| ------------------------- | ------------------------ |-------------------|
+| Creación de boletines     |         HU 001           |                   |
+| Publicación automática    |         HU 001           |                   |
+| Gestió de fuentes         |         HU 001           |                   |
+| Navegación por categorías |         HU 002           |                   |
+| Creación de boletines     |         HU 001           |                   |
+| Creación de boletines     |         HU 001           |                   |
+| Creación de boletines     |         HU 001           |                   |
+| Creación de boletines     |         HU 001           |                   |
+| Creación de boletines     |         HU 001           |                   |
+| Creación de boletines     |         HU 001           |                   |
+| Creación de boletines     |         HU 001           |                   |
+| Creación de boletines     |         HU 001           |                   |
+| Creación de boletines     |         HU 001           |                   |
 
 **Objetivos logrados**
