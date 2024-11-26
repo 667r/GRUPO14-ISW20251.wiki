@@ -22,4 +22,13 @@
 | Seguimiento del estado del reporte|         HU 006           | no implementado  |
 | Respuesta al usuario|         HU 006           |   no implementado  |
 
-**Objetivos logrados**
+
+**Conclusión de los objetivos cumplidos**
+
+Logramos satisfacer la mayoría de los objetivos establecidos en un inicio, demostrando un avance constante para cumplir con el proposito final. La plataforma es funcional, accesible y cumple con las expectativas en términos de centralización y organización de la información clave. Los usuarios pueden navegar fácilmente y acceder rápidamente a los contenidos relevantes, facilitando así la toma de decisiones estratégicas mediante la inclusión de un buscador con filtros temáticos y geográficos.
+
+Además, se entregó el proyecto dentro del tiempo y presupuesto previstos, lo que asegura un cumplimiento riguroso de las metas establecidas en el cronograma.
+
+Sin embargo, no se logró cumplir completamente con dos objetivos específicos: la revisión de boletines y la actualización constante de contenidos sobre temas tecnológicos, avances científicos y patentes. Aunque estos aspectos representan áreas de mejora, el progreso alcanzado en los otros objetivos demuestra el compromiso y la eficiencia del equipo en entregar una solución adaptable a las necesidades de los usuarios. 
+
+En resumen, el proyecto alcanzó con éxito su propósito principal, dejando un sólido punto de partida para futuras iteraciones y mejoras.
