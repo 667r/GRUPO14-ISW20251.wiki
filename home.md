@@ -6,3 +6,4 @@ Los elementos trabajados son los siguientes:
 * [Modelo de dominio](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Modelo-de-dominio)
 * [Diagramas de Secuencia](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Diagramas-de-Secuencia)
 * [Servicios](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Servicios)
+* [Resultados Finales](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Resultados-Finales)
