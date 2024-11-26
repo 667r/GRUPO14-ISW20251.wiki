@@ -15,11 +15,11 @@
 | Roles de usuario             |         HU 004           |                   |
 | Asignación de accesos        |         HU 004           |                   |
 | Control de seguridad         |         HU 004           |                   |
-| Gestión de suscripciones     |         HU 005           |                   |
-| Envío de notificaciones      |         HU 005           |                   |
-| Formulario de reporte de errores|         HU 006           |                   |
-| Configuración de preferencias|         HU 006           |                   |
-| Configuración de preferencias|         HU 006           |                   |
-| Configuración de preferencias|         HU 006           |                   |
+| Gestión de suscripciones     |         HU 005           |  no implementado   |
+| Envío de notificaciones      |         HU 005           |  no implementado   |
+| Formulario de reporte de errores|         HU 006           | no implementado |
+| Notificación al equipo de soporte|         HU 006           | no implementado  |
+| Seguimiento del estado del reporte|         HU 006           | no implementado  |
+| Respuesta al usuario|         HU 006           |   no implementado  |
 
 **Objetivos logrados**
