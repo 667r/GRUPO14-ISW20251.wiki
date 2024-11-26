@@ -3,8 +3,8 @@
 
 | Historia de usuario |      Funcionalidades     | Código relacionado|
 | ------------------- | ------------------------ |-------------------|
-|        HU 001       |  Creación de boletines   |                   |
-|                     |                          |                   |
+|        HU 001       | - Creación de boletines  
+                        - Verificacion de contenidos | | 
 |                     |                          |                   |
 |        HU 002       |                          |                   |
 |        HU 003       |                          |                   |
