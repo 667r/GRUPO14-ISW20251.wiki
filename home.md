@@ -7,3 +7,7 @@ Los elementos trabajados son los siguientes:
 * [Diagramas de Secuencia](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Diagramas-de-Secuencia)
 * [Servicios](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Servicios)
 * [Resultados Finales](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Resultados-Finales)
+
+# WIKI Grupo 14
+## Los elementos trabajados son los siguientes:
+[Autoevaluación estado del proyecto](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Autoevaluación estado del proyecto)
