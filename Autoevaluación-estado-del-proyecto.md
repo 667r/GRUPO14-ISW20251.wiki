@@ -5,15 +5,19 @@ title: Autoevaluación del estado del proyecto
 
 
 
+
 # Alphas identificados:
 <ul>
   <li>Requisitos
     <ul>
       <li>Coherentes</li>
-      <li>Definidos</li>
+      <li>Definidos
+        <ul>
           El cliente definió los requisitos claramente y aunque hubo agregados, no 
           cambiaron el plan inicial. La mayoría de los funcionales se implementaron bien, 
           pero falta mejorar lo visual.
+        </ul>
+      </li>
     </ul>
   </li>
   <li>Stakeholders
