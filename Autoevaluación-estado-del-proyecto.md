@@ -3,6 +3,7 @@ title: Autoevaluación del estado del proyecto
 ---
 
 
+
 # Alphas identificados:
 <ul>
   <li>Requisitos
@@ -28,14 +29,18 @@ title: Autoevaluación del estado del proyecto
       <li>Esbozada</li>
       <li>Tratada</li>
       <li>Trabajada</li>
+          Se identificó una necesidad real (gestión de material y de PDFs), pero no se ha 
+          probado con usuarios finales ni confirmado su utilidad para el cliente.
     </ul>
   </li>
   <li>Sistema de Software
     <ul>
       <li>Arquitectura seleccionada</li>
       <li>Demostrable</li>
-      <li>Operacional</li>
       <li>Usable</li>
+            Existe un prototipo funcional que cumple con los requisitos básicos, aunque 
+            tiene 
+            errores y necesita mejoras visuales y de configuración.
     </ul>
   </li>
   <li>Trabajo
