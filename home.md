@@ -9,5 +9,5 @@ Los elementos trabajados son los siguientes:
 * [Resultados Finales](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Resultados-Finales)
 
 # WIKI Grupo 14
-## Los elementos trabajados son los siguientes:
-* [Autoevaluación estado del proyecto]
+ Los elementos trabajados son los siguientes:
+* [Autoevaluación estado del proyecto](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Autoevaluaci%C3%B3n-estado-del-proyecto)
