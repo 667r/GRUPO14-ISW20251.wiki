@@ -8,6 +8,7 @@ title: Autoevaluación del estado del proyecto
 
 
 
+
 # Alphas identificados:
 <ul>
   <li>Requisitos
@@ -93,3 +94,6 @@ title: Autoevaluación del estado del proyecto
 
 
 # Alphas prioritarios
+
+
+# Análisis de riesgos
