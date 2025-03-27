@@ -9,6 +9,7 @@ title: Autoevaluación del estado del proyecto
 
 
 
+
 # Alphas identificados:
 <ul>
   <li>Requisitos
@@ -86,9 +87,12 @@ title: Autoevaluación del estado del proyecto
   <li>Equipo
     <ul>
       <li>Estable</li>
-      <li>Conocido</li>
+      <li>Conocido
+        <ul>
+            El equipo está conformado, a pesar del cambio de integrantes, todos están 
+            informados sobre el proyecto.
+        </ul>
+      </li>
     </ul>
-     El equipo está conformado, a pesar del cambio de integrantes, todos están informados 
-     sobre el proyecto.
   </li>
 </ul>
