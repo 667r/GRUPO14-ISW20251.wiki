@@ -9,6 +9,7 @@ title: Autoevaluación del estado del proyecto
 
 
 
+
 # Alphas identificados:
 <ul>
   <li>Requisitos
@@ -66,7 +67,7 @@ title: Autoevaluación del estado del proyecto
         <ul>
             El trabajo en una primera instancia fue un poco lento y descoordinado
             ya que no se conocían contenedores para la dockerización del proyecto,
-            pero entre que se dockerizó y se coordinó mejor el trabajo ya se dió una 
+            pero entre que se dockerizó y se coordinó mejor el equipo, se dió una 
             metodología específica para trabajar.
         </ul>
       </li>
@@ -94,6 +95,7 @@ title: Autoevaluación del estado del proyecto
 
 
 # Alphas prioritarios
+
 
 
 # Análisis de riesgos
