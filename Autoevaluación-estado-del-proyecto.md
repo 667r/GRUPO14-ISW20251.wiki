@@ -10,6 +10,7 @@ title: Autoevaluación del estado del proyecto
 
 
 
+
 # Alphas identificados:
 <ul>
   <li>Requisitos
@@ -96,3 +97,30 @@ title: Autoevaluación del estado del proyecto
     </ul>
   </li>
 </ul>
+
+# Alphas prioritarios:
+- Para los dos Alphas más prioritarios, nos vamos a enfocar en Requisitos y Stakeholders, ya que ambos impactan directamente la calidad del producto y su aceptación por parte del cliente.
+
+**1.Requisitos De "Definidos" a "Aceptables"**
+
+Medidas concretas para avanzar a "Aceptables":
+
+    **1. Revisión detallada de los requisitos visuales:** Identificar específicamente qué aspectos del diseño necesitan mejoras (UI, accesibilidad, usabilidad).
+
+    **2. Validación con el cliente:** Mostrar las funcionalidades implementadas hasta el momento y obtener retroalimentación sobre si cumplen con sus expectativas.
+
+    **3. Establecimiento de criterios de aceptación:** Definir con claridad cómo se considerará un requisito completamente implementado.
+
+    **4. Pruebas de usuario:** Hacer pequeñas sesiones con potenciales usuarios para evaluar la experiencia y ajustar según el feedback.
+
+**2. Stakeholders De "Ausentes" a "Colaboradores"**
+
+Medidas concretas para avanzar a "Colaboradores":
+
+    **1. Solicitar reuniones periódicas con el cliente:** Asegurar su participación en revisiones de avances y obtener su feedback constante.
+
+    **2. Establecer un canal de comunicación más directo:** Puede ser un grupo en una plataforma como el mismo gitlab o un documento compartido para comentarios.
+
+    **3. Proponer una revisión formal del producto:** Presentar la versión actual y preguntar qué ajustes considera necesarios.
+
+    **4. Documentar las interacciones con el cliente:** Registrar las solicitudes y observaciones del cliente para darles seguimiento.
