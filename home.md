@@ -10,4 +10,4 @@ Los elementos trabajados son los siguientes:
 
 # WIKI Grupo 14
 ## Los elementos trabajados son los siguientes:
-[Autoevaluación estado del proyecto](https://gitlab.com/analisis-y-dise-o-de-software/Vigifia/-/wikis/Autoevaluación estado del proyecto)
+* [Autoevaluación estado del proyecto]
