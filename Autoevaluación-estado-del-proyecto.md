@@ -1,6 +1,7 @@
 ---
 title: Autoevaluación del estado del proyecto
 ---
+
 # Alphas identificados:
 
 * Requisitos
@@ -54,3 +55,45 @@ Medidas concretas para avanzar a "Colaboradores":
 2. **Establecer un canal de comunicación más directo:** Puede ser un grupo en una plataforma como el mismo gitlab o un documento compartido para comentarios.
 3. **Proponer una revisión formal del producto:** Presentar la versión actual y preguntar qué ajustes considera necesarios.
 4. **Documentar las interacciones con el cliente:** Registrar las solicitudes y observaciones del cliente para darles seguimiento.
+
+
+# Riesgos :
+
+1. **Duplicación de boletines**
+     * Descripción: Si dos personas por error crean el mismo boletín el sistema público ambas.
+     * Objetivo afectado: Consistencia de información pública.
+     * Impacto : Alto.
+     * Probabilidad de ocurrencia : Media.
+     * Estado de riesgo : Activo y no mitigado.
+2. **Edición de boletines**
+     * Descripción: En caso de error no se pueden editar , se podrían re-subir pero no hay una 
+                    herramienta para eliminar el erróneo.
+     * Objetivo Afectado: Calidad del contenido publicado
+     * Impacto : Alto.
+     * Probabilidad de ocurrencia: Alto.
+     * Estado de Riesgo : Activo y no mitigado.
+
+3. **Cambio en requisito**
+     * Descripción: Si los stakeholders tiene cambio en los requerimiento y están conforme con 
+                    lo desarrollado.
+     * Objetivo afectado : Cumplimiento de requisitos.
+     * Impacto : Alto.
+     * Probabilidad de ocurrencia : Alto.
+     * Estado de Riesgo : Activo y no mitigado.
+
+4. **Bajo rendimiento** 
+     * Descripción: Consultas o transacciones lentas de la página, en caso de consultas masiva a 
+                    futuro.
+     * Objetivo afectado : Cumplimiento de requisitos
+     * Impacto : Bajo
+     * Probabilidad de ocurrencia : Alto
+     * Estado de Riesgo : No activo
+
+5. **Problema con el registro e inicio de sesión**
+     * Descripción: El sistema actual no diferencia entre los tipos de usuario, lo que significa 
+                    que el inicio de sesión confirma el acceso, pero no tiene un impacto real en 
+                    la funcionalidad del sistema.
+     * Objetivo Afectado:Gestión y control de usuarios, seguridad, experiencia del usuario.
+     * Impacto: Alto.
+     * Probabilidad de Ocurrencia: Alta.
+     * Estado de Riesgo: Activo y no mitigado.
