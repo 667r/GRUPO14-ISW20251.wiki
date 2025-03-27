@@ -2,20 +2,62 @@
 title: Autoevaluación del estado del proyecto
 ---
 
+
 # Alphas identificados:
 <ul>
-  <li>Requisitos</li>
-  <li>Stakeholders</li>
+  <li>Requisitos
+    <ul>
+      <li>Coherentes</li>
+      <li>Definidos</li>
+          El cliente definió los requisitos claramente y aunque hubo agregados, no 
+          cambiaron el plan inicial. La mayoría de los funcionales se implementaron bien, 
+          pero falta mejorar lo visual.
+    </ul>
+  </li>
+  <li>Stakeholders
+    <ul>
+      <li>Representados</li>
+      <li>Ausentes</li>
+          El cliente participó en la fase inicial y respondió preguntas, pero no evaluó los 
+          hitos ni se involucró en la revisión final. No se sabe si está satisfecho con el 
+          resultado.
+    </ul>
+  </li>
   <li>Oportunidad
     <ul>
-      <li>Indented item</li>
+      <li>Esbozada</li>
+      <li>Tratada</li>
+      <li>Trabajada</li>
+    </ul>
+  </li>
+  <li>Sistema de Software
+    <ul>
+      <li>Arquitectura seleccionada</li>
+      <li>Demostrable</li>
+      <li>Operacional</li>
+      <li>Usable</li>
+    </ul>
+  </li>
+  <li>Trabajo
+    <ul>
+      <li>En curso</li>
+      <li>Lento en un comienzo</li>
+    </ul>
+  </li>
+  <li>Forma de trabajo
+    <ul>
+      <li>Mejorada</li>
+      <li>Con bases establecidas</li>
+      <li>En uso</li>
+    </ul>
+  </li>
+  <li>Equipo
+    <ul>
+      <li>Estable</li>
+      <li>Conocido</li>
       <li>Indented item</li>
     </ul>
   </li>
-  <li>Sistema de Software</li>
-  <li>Trabajo</li>
-  <li>Forma de trabajo</li>
-  <li>Equipo</li>
 </ul>
 
 
