@@ -1,7 +1,23 @@
 ---
 title: Autoevaluación del estado del proyecto
 ---
+
 # Alphas identificados:
+<ul>
+  <li>Requisitos</li>
+  <li>Stakeholders</li>
+  <li>Oportunidad
+    <ul>
+      <li>Indented item</li>
+      <li>Indented item</li>
+    </ul>
+  </li>
+  <li>Sistema de Software</li>
+  <li>Trabajo</li>
+  <li>Forma de trabajo</li>
+  <li>Equipo</li>
+</ul>
+
 
 * Requisitos: 
 ** Coherente
