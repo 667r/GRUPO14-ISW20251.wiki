@@ -47,7 +47,8 @@
 
 # Diagrama de contexto
 
-![03-_Modelo_de_contexto___dominio](uploads/c98a819ff2fccf6753f729d83425c91e/03-_Modelo_de_contexto___dominio.jpeg)
+![diagrama de contexto](https://github.com/user-attachments/assets/e2b81ae7-7a40-454e-90fc-9764786a1c31)
+
 
 ***
 
