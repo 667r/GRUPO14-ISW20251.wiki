@@ -13,7 +13,7 @@ Implica trabajo moderado con cierta lógica de negocio, ajustes tanto en fronten
 * Story Point 5 – Complejidad media-alta:
 Estas tareas suelen incluir integración con APIs o librerías externas, múltiples casos de uso, o validaciones complejas. Por ejemplo, generar gráficos interactivos con datos dinámicos o permitir la carga y procesamiento de archivos subidos por el usuario.
 
-Story Point 6 – Alta complejidad:
+* Story Point 6 – Alta complejidad:
 Aquí se incrementa la incertidumbre. Son tareas con varias partes móviles, posibles dependencias entre equipos, o necesidad de pruebas rigurosas. Puede incluir funcionalidades como búsquedas avanzadas con filtros múltiples o sincronización con fuentes de datos externas.
 
 * Story Point 7 – Muy alta complejidad:
