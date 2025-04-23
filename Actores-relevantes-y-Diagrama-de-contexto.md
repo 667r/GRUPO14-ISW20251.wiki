@@ -1,15 +1,47 @@
 # Actores relevantes
-**Actores Internos:**
-- Administrador: Unidad de Información
-- Colaboradores: Equipo de U3I,
-- Ejecutivos de Innovación de la Unidad de Programas y Proyectos , UPP,
-Unidad de Desarrollo Territorial, UDT.
+## Actores Internos (actualizados)
+###  Administrador
 
-**Actores externos:**
-- Usuarios: de la Información generada en la Plataforma y en el proceso de
-Vigilancia (Boletines, Estudios y Panoramas)
-- Profesionales de los servicios del Minagri (FIA, Inia, Ciren, Conaf, Odepa, Infor,
-Sag, Indap), Corfo, Min. Ciencias, Universidades, Empresas Consultoras.
+* Unidad de Información.
+
+* Encargado de la gestión general del sistema, configuración de roles, permisos y mantenimiento.
+
+### Colaboradores
+
+* Equipo de U3I, Ejecutivos de Innovación de la UPP y Unidad de Desarrollo Territorial (UDT).
+
+* Realizan análisis de información, creación y edición de contenido (boletines, estudios, panoramas).
+
+###  Validador de contenido (Nuevo)
+
+* Puede ser un rol asignado a un colaborador o usuario especializado.
+
+* Su función es revisar y aprobar los boletines antes de su publicación final.
+
+### Motor de notificaciones (Nuevo, automatizado)
+
+* Componente automatizado del sistema.
+
+* Encargado de enviar alertas por correo o dentro del sistema (plazos, nuevos boletines, cambios en fuentes).
+
+## Actores Externos (actualizados)
+### Usuarios
+
+* Usuarios finales que consumen la información generada (boletines, panoramas, estudios).
+
+* Solo lectura, pero pueden suscribirse y recibir notificaciones.
+
+### Profesionales
+
+* De instituciones asociadas como FIA, INIA, Ciren, CONAF, Odepa, Infor, SAG, INDAP, Corfo, MinCiencia, universidades, consultoras.
+
+* Utilizan la información como base para decisiones estratégicas o difusión.
+
+### Fuentes externas (Nuevo)
+
+* APIs, bases de datos y sistemas de información científica confiables como FAO, boletines meteorológicos, revistas académicas, etc.
+
+
 
 # Diagrama de contexto
 
