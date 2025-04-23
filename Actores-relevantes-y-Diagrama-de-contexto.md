@@ -42,6 +42,8 @@
 * APIs, bases de datos y sistemas de información científica confiables como FAO, boletines meteorológicos, revistas académicas, etc.
 
 
+***
+
 
 # Diagrama de contexto
 
@@ -51,5 +53,5 @@
 
 # Justifiacion de las actualizaciones
 
-La incorporación de nuevos actores al modelo del sistema y la actualización del diagrama de contexto se fundamentan en la necesidad de reflejar adecuadamente las funcionalidades solicitadas por el cliente en los nuevos requerimientos. Por ejemplo, el requerimiento 1. Recopilación de datos indica que el sistema debe conectarse a fuentes externas como la FAO o boletines meteorológicos, lo que justifica la incorporación del actor Fuentes externas, que ahora forma parte del flujo de datos hacia Vigifia. Asimismo, el punto 2. Procesamiento de información establece que se debe permitir una validación previa del contenido antes de su publicación, lo que motivó la adición del rol Validador de contenido, encargado de asegurar la calidad editorial y científica. Además, en el requerimiento 4. Publicación y distribución, se menciona explícitamente el uso de notificaciones y envío automático por correo electrónico, lo que sustenta la inclusión del actor automatizado Motor de notificaciones, como parte del sistema interno. Estos cambios permiten al sistema representar con fidelidad los nuevos parametros exigidos por el cliente.
+> La incorporación de nuevos actores al modelo del sistema y la actualización del diagrama de contexto se fundamentan en la necesidad de reflejar adecuadamente las funcionalidades solicitadas por el cliente en los nuevos requerimientos. Por ejemplo, el requerimiento 1. Recopilación de datos indica que el sistema debe conectarse a fuentes externas como la FAO o boletines meteorológicos, lo que justifica la incorporación del actor Fuentes externas, que ahora forma parte del flujo de datos hacia Vigifia. Asimismo, el punto 2. Procesamiento de información establece que se debe permitir una validación previa del contenido antes de su publicación, lo que motivó la adición del rol Validador de contenido, encargado de asegurar la calidad editorial y científica. Además, en el requerimiento 4. Publicación y distribución, se menciona explícitamente el uso de notificaciones y envío automático por correo electrónico, lo que sustenta la inclusión del actor automatizado Motor de notificaciones, como parte del sistema interno. Estos cambios permiten al sistema representar con fidelidad los nuevos parametros exigidos por el cliente.
 
