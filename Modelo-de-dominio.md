@@ -61,8 +61,9 @@
 - Ofrece una interfaz de usuario para la personalización de boletines y la configuración de alertas de nuevas actualizaciones.
 - Facilita la integración con redes sociales y correo electrónico para distribuir boletines.
 
-*Modelo gráfico*
+*Modelo gráfico Actualizado*
 
 ![Modelo Dominio 2](https://github.com/user-attachments/assets/08021e93-ab61-4503-990f-05a06094109b)
 
+*Versión Anterior*
 ![domainmodel2](uploads/bd54a69b381261c930123945a7275064/domainmodel2.png)
