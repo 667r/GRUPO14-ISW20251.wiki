@@ -63,4 +63,6 @@
 
 *Modelo gráfico*
 
+![Modelo Dominio 2](https://github.com/user-attachments/assets/08021e93-ab61-4503-990f-05a06094109b)
+
 ![domainmodel2](uploads/bd54a69b381261c930123945a7275064/domainmodel2.png)
