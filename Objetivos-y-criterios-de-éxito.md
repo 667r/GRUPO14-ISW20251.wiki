@@ -1,14 +1,14 @@
 # Objetivo General
-Desarrollar una plataforma web con acceso multiplataforma que centralice la información deseada facilitando el ingreso y la toma de decisiones.
-- **Criterio de éxito**: Entrega del proyecto en el tiempo acordado y dentro del presupuesto previsto. Además de disponer la plataforma con todas sus funcionalidades requeridas y que satisfacer a los usuarios en la facilidad de uso, accesibilidad y utilidad de la información.
+Desarrollar una página web interactiva que permita generar y disponer de boletines informativos relacionados con la vigilancia científica agrícola, incorporando datos actualizados de fuentes externas, personalización de boletines, y distribución multiplataforma para facilitar la toma de decisiones y la difusión de información relevante.
+- **Criterio de éxito**: Entregar el proyecto dentro del plazo, con una plataforma funcional que incluya todas las características definidas y que garantice la accesibilidad, facilidad de uso, y eficiencia en la distribución de contenido.
   
 # Objetivos Específicos
 
-* Generar y verificar los boletines.
-**Criterio de éxito**: Generación y revisión eficiente de boletines para asegurar que la información distribuida sea precisa y de calidad.
+* Integrar datos agrícolas de fuentes externas relevantes
+**Criterio de éxito**: El sistema debe poder importar datos automáticamente desde fuentes como bases de datos, publicaciones académicas y fuentes agrícolas con un mínimo de precisión en la importación.
 
-* Centralizar y organizar la información clave en una plataforma accesible y fácil de navegar para los usuarios.
-**Criterio de éxito**: Los usuarios deben poder acceder rápidamente a contenidos de relevancia.
+* Desarrollar un sistema de filtrado y categorización de la información
+**Criterio de éxito**: Los usuarios podrán acceder fácilmente a la información filtrada por categorías y por regiones, con tiempos de respuesta mínimos para las búsquedas.
 
 * Ofrecer contenidos actualizados sobre temas tecnológicos, avances científicos, y patentes que sigan los lineamientos del ministerio y de la FIA.
 **Criterio de éxito**: Actualización semanal de contenidos con un mínimo de publicaciones nuevas al mes.
