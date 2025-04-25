@@ -31,6 +31,3 @@ Desarrollar una página web interactiva que permita generar y disponer de boleti
 * Implementar medidas de seguridad y mantenimiento continuos
 
 **Criterio de éxito**: La plataforma contará con autenticación segura, copias de seguridad automáticas periódicas y actualizaciones regulares para mejorar funcionalidades y corregir errores.
-
-* Entregar el proyecto dentro de del tiempo y presupuesto propuestos.
-**Criterio de éxito**: Cumplir con el cronograma para garantizar que la plataforma este lista a tiempo y detallar los gastos para seguir el presupuesto.
