@@ -4,7 +4,9 @@ Desarrollar una página web interactiva que permita generar y disponer de boleti
   
 # Objetivos Específicos
 
-* Generar y verificar los boletines. * **Criterio de éxito:** Generación y revisión eficiente de boletines para asegurar que la información distribuida sea precisa y de calidad.
+* Generar y verificar los boletines.
+
+**Criterio de éxito:** Generación y revisión eficiente de boletines para asegurar que la información distribuida sea precisa y de calidad.
 
 * Ofrecer contenidos actualizados sobre temas tecnológicos, avances científicos, y patentes que sigan los lineamientos del ministerio y de la FIA. 
 
