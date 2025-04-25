@@ -32,6 +32,6 @@ Desarrollar una página web interactiva que permita generar y disponer de boleti
 
 **Criterio de éxito**: La plataforma contará con autenticación segura, copias de seguridad automáticas periódicas y actualizaciones regulares para mejorar funcionalidades y corregir errores.
 
-#Justificación de las actualizaciones
+# Justificación de las actualizaciones
 
 La actualización de los objetivos responden a una revisión integral de los nuevos requisitos del cliente y los artefactos previos del proyecto, con el fin de garantizar que la plataforma web cumpla con las expectativas actuales del usuario final. A través de esta actualización, buscamos optimizar la funcionalidad y la eficiencia del sistema, así como mejorar la usabilidad y accesibilidad de la plataforma, factores esenciales para el éxito del proyecto.
