@@ -6,7 +6,7 @@ Desarrollar una página web interactiva que permita generar y disponer de boleti
 
 * Integrar datos agrícolas de fuentes externas relevantes
 
-**Criterio de éxito**: El sistema debe poder importar datos automáticamente desde fuentes como bases de datos, publicaciones académicas y fuentes agrícolas con un mínimo de precisión en la importación.
+ **Criterio de éxito**: El sistema debe poder importar datos automáticamente desde fuentes como bases de datos, publicaciones académicas y fuentes agrícolas con un mínimo de precisión en la importación.
 
 * Desarrollar un sistema de filtrado y categorización de la información
 
