@@ -5,13 +5,16 @@ Desarrollar una página web interactiva que permita generar y disponer de boleti
 # Objetivos Específicos
 
 * Integrar datos agrícolas de fuentes externas relevantes
+
 **Criterio de éxito**: El sistema debe poder importar datos automáticamente desde fuentes como bases de datos, publicaciones académicas y fuentes agrícolas con un mínimo de precisión en la importación.
 
 * Desarrollar un sistema de filtrado y categorización de la información
+
 **Criterio de éxito**: Los usuarios podrán acceder fácilmente a la información filtrada por categorías y por regiones, con tiempos de respuesta mínimos para las búsquedas.
 
-* Ofrecer contenidos actualizados sobre temas tecnológicos, avances científicos, y patentes que sigan los lineamientos del ministerio y de la FIA.
-**Criterio de éxito**: Actualización semanal de contenidos con un mínimo de publicaciones nuevas al mes.
+* Implementar un sistema de gestión de usuarios con roles y permisos
+
+**Criterio de éxito**: La plataforma incluirá roles como administrador, editor y lector, con un control de acceso adecuado para cada tipo de usuario. Los usuarios podrán colaborar en la creación de los boletines de manera eficiente.
 
 * Facilitar la toma de decisiones estratégicas disponiendo documentos y reportes clasificados según el interés ministerial.
 **Criterio de éxito**: Inclusión de un buscador avanzado con filtros temáticos y geográficos.
