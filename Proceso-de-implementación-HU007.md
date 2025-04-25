@@ -1,9 +1,7 @@
-# Implementación de HU: Importación de fuentes externas
-
 ## Historia de Usuario implementada
 
-> **HU: Importación de datos externos**  
-> *Como administrador de contenidos*, quiero que la plataforma permita importar fuentes externas, ya sea mediante archivos CSV o APIs, para garantizar que los boletines puedan generarse con información actualizada.
+> **HU: Importación de datos con fuentes externas**  
+> **Como** usuario editor, **quiero** poder importar información desde archivos CSV o conectarme a APIs externas, **para** para mejorar boletines con datos científicos sin tener que ingresar todo manualmente.
 
 ---
 
