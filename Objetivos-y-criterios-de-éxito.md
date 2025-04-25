@@ -16,8 +16,9 @@ Desarrollar una página web interactiva que permita generar y disponer de boleti
 
 **Criterio de éxito**: La plataforma incluirá roles como administrador, editor y lector, con un control de acceso adecuado para cada tipo de usuario. Los usuarios podrán colaborar en la creación de los boletines de manera eficiente.
 
-* Facilitar la toma de decisiones estratégicas disponiendo documentos y reportes clasificados según el interés ministerial.
-**Criterio de éxito**: Inclusión de un buscador avanzado con filtros temáticos y geográficos.
+* Implementar medidas de seguridad y mantenimiento continuos
+
+**Criterio de éxito**: La plataforma contará con autenticación segura, copias de seguridad automáticas periódicas y actualizaciones regulares para mejorar funcionalidades y corregir errores.
 
 * Entregar el proyecto dentro de del tiempo y presupuesto propuestos.
 **Criterio de éxito**: Cumplir con el cronograma para garantizar que la plataforma este lista a tiempo y detallar los gastos para seguir el presupuesto.
