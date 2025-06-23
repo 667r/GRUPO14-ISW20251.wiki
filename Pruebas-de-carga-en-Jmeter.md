@@ -7,17 +7,22 @@
 
 ### `GET /api/boletines/`
 
-- **Usuarios simulados:** `100`
-- **Ramp-Up Period:** `2` segundos
+- **Usuarios simulados:** `750`
+- **Ramp-Up Period:** `30` segundos
 - **Archivo:** `prueba_boletines.jmx`[Enlace](https://github.com/667r/GRUPO14-ISW20251/blob/main/loadtests/prueba_boletines.jmx)
 - **Resultado esperado:** Tiempo de respuesta menor a 1000 ms.
-- **Resultado observado:** falla de un 28% 
+- **Resultado observado:** falla de un 28.8% 
+<img width="837" alt="Response Time Graph" src="https://github.com/user-attachments/assets/1ad16f40-d22b-4fec-9dd3-99c0b4a35855" />
+
 ### **Observaciones que pueden afectar el tiempo:** 
-- Sobrecarga momentánea del servidor por el ramp-up tan agresivo.
-- Alguna consulta en el backend más costosa.
-- Ausencia de cache o de optimización en ese endpoint en cargas tan agresivas.
+
+- Carga acumulada debido a la gran cantidad de usuarios concurrentes (750).
+- Posibles cuellos de botella en consultas a base de datos o de respuestas.
+- El sistema puede no estar optimizado para cargas tan grandes de forma continua.
+- Recursos limitados del entorno de ejecución (CPU, memoria, red).
+
 ### **Razonamiento Final:**
-Se alcanza el resultado esperado con un ramp-up de 3 segundos porque el sistema dispone de más tiempo para distribuir y procesar las solicitudes de manera progresiva, evitando la sobrecarga repentina que ocurre con un ramp-up de solo 2 segundos. En ese caso más agresivo, muchas solicitudes llegan casi simultáneamente, lo que puede saturar temporalmente recursos como la base de datos o el servidor de aplicación, provocando respuestas lentas o fallidas. Por lo tanto, la diferencia en el comportamiento no se debe a la cantidad total de usuarios, sino a la velocidad con que se acumula la carga, lo que revela una limitación del sistema frente a aumentos abruptos de tráfico.
+Con 750 usuarios distribuidos en 30 segundos, se observa que el sistema alcanza su límite de rendimiento en ciertos momentos, reflejado en tiempos de respuesta que superan el umbral deseado.  La alta carga total genera un punto de saturación natural donde los recursos del servidor se ven exigidos al máximo. Esto sugiere que, si bien el sistema puede escalar razonablemente bajo cargas medias, no está completamente preparado para soportar una concurrencia tan alta de forma sostenida sin degradación del rendimiento. La causa no parece ser la velocidad del ramp-up, sino la magnitud total del tráfico simulado.
 
 
 ---
