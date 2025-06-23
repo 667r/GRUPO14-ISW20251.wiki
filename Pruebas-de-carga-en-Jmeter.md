@@ -9,7 +9,7 @@
 
 - **Usuarios simulados:** `100`
 - **Ramp-Up Period:** `2` segundos
-- **Archivo:** `prueba_boletines.jmx`
+- **Archivo:** `prueba_boletines.jmx`[Enlace](https://github.com/667r/GRUPO14-ISW20251/blob/main/loadtests/prueba_boletines.jmx)
 - **Resultado esperado:** Tiempo de respuesta menor a 1000 ms.
 - **Resultado observado:** falla de un 28% 
 ### **Observaciones que pueden afectar el tiempo:** 
@@ -26,12 +26,13 @@ Se alcanza el resultado esperado con un ramp-up de 3 segundos porque el sistema 
 
 ### `GET /api/ping/`
 
-- Archivo: `prueba_ping.jmx`
+- Archivo: `prueba_ping.jmx`[Enlace](https://github.com/667r/GRUPO14-ISW20251/blob/main/loadtests/prueba_ping.jmx)
 
 ### `GET /api/fuentes/`
 
-- Archivo: `prueba_fuentes.jmx`
-
+- Archivo: `prueba_fuentes.jmx`[Enlace](https://github.com/667r/GRUPO14-ISW20251/blob/main/loadtests/pruebas_fuentes.jmx)
+> Para ejecutar esta prueba hay que aplicar las migraciones que están especificadas README general para levantar el proyecto o no se puede acceder al endpoint
+---
 > Estas pruebas están listas para ser ejecutadas pero el hito pedia el estudio de una.
 
 
