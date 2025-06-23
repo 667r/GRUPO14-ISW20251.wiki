@@ -1,6 +1,6 @@
 # Issue de Calidad 1: Complejidad Cognitiva Excesiva en `vista_csv`
 
-## ![image](https://github.com/user-attachments/assets/d388a88b-828c-418a-8140-6792dfb2fb09)
+![image](https://github.com/user-attachments/assets/d388a88b-828c-418a-8140-6792dfb2fb09)
 
 
 **Ubicación:** `vigifia_app/views.py`  
